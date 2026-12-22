@@ -2,10 +2,6 @@
 
 Meta Quest 3で動作する，分岐型の360度VR動画教材です．学習者は映像を見て状況を判断し，手で選択肢に触れて次の場面へ進みます．アプリは選択した項目，遷移先，選択までの時間を記録します．
 
-## 共同研究用の配布版
-
-このリポジトリは，torigoe-lab が開発した `VR_interactive` の2026年12月21日時点の構成を基にしています．開発用の履歴から独立して，Unityプロジェクトと配布用の教材動画を管理します．
-
 **初めて復元する方へ**　リポジトリ直下の `Videos/` に，人物の映り込みを確認し，必要箇所にモザイク処理を施した配布用MP4を置きます．動画の実体は [Git LFS](https://git-lfs.com/) で管理します．動画はAPKには含まれません．クローン後，以下の手順でQuest側にも手動でコピーします．
 
 - [Git LFSを設定](https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage)した環境でクローンします．動画が小さなテキストファイルとして取得された場合は，クローン先の直下で `git lfs install --local`，続けて `git lfs pull` を実行します．
