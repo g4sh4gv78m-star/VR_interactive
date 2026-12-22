@@ -1,0 +1,137 @@
+# VR_interactive / Unity 6.3 / Meta Quest 3
+# Assets, Packages, ProjectSettings と必要な .meta は Git で管理する。
+# このファイルは Assets と同じ階層に置く。
+
+# Unity が再生成するデータとローカル設定
+/.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+*.log
+sysinfo.txt
+mono_crash.*
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+/[Aa]ssets/**/TDImportCache/
+/[Aa]ssets/**/TDImportCache.meta
+
+# Android ビルド、Burst のデバッグ情報、配布用パッケージ
+/[Bb]uild/
+/[Bb]uilds/
+/[Ee]xported[Oo]bj/
+/*_BurstDebugInformation_*/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+*.apk
+*.apk.meta
+*.aab
+*.aab.meta
+*.obb
+*.obb.meta
+*.unitypackage
+*.unitypackage.meta
+.gradle/
+/[Aa]ssets/Plugins/Android/**/*.gradle.backup*
+/[Aa]ssets/Plugins/Android/**/local.properties
+crashlytics-build.properties
+
+# Visual Studio、Rider、OS の生成ファイル
+.vs/
+.vsconfig
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+*.tmp
+*.opendb
+*.VC.db
+*.pidb
+*.pidb.meta
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 既定では動画素材と編集データを除外する。配布用の例外は末尾にまとめる。
+# 同名の .meta も除外し、必要なアセットの .meta は保持する。
+/[Vv]ideos/
+*.[mM][pP]4
+*.[mM][pP]4.meta
+*.[mM][oO][vV]
+*.[mM][oO][vV].meta
+*.[mM]4[vV]
+*.[mM]4[vV].meta
+*.[mM][kK][vV]
+*.[mM][kK][vV].meta
+*.[aA][vV][iI]
+*.[aA][vV][iI].meta
+*.[wW][eE][bB][mM]
+*.[wW][eE][bB][mM].meta
+*.[iI][nN][sS][vV]
+*.[iI][nN][sS][vV].meta
+*.aup2
+*.aup2.meta
+*.aup
+*.aup.meta
+
+# 実機ログと研究データ（branch_selection_log_*.csv を含む）
+# 教材用の設定 CSV が必要な場合は確認後にファイル単位で例外を追記する。
+*.[cC][sS][vV]
+*.[cC][sS][vV].meta
+app_log*.txt
+app_log*.txt.meta
+/ResearchData/
+/ExperimentData/
+/SessionLogs/
+# 例として下の2行の先頭の「# 」を外し、実際のパスに書き換える。
+# !/Assets/Config/Example.csv
+# !/Assets/Config/Example.csv.meta
+
+# 署名鍵と開発PC固有の認証情報
+*.keystore
+*.keystore.meta
+*.jks
+*.jks.meta
+*.p12
+*.p12.meta
+*.pfx
+*.pfx.meta
+*.key
+*.key.meta
+*.pem
+*.pem.meta
+.env
+.env.meta
+.env.*
+!.env.example
+!.env.example.meta
+key.properties
+keystore.properties
+.upmconfig.toml
+.npmrc
+
+# 共同研究用。ルートの Videos 直下で、教材用の次の10ファイルだけを候補にする。
+# 中身は判別できないため、処理済み動画の確認後に入れること。
+!/Videos/
+/Videos/*
+!/Videos/オープニング_190度_injected.mp4
+!/Videos/ボート操縦_190度_injected.mp4
+!/Videos/溺水_190度_injected.mp4
+!/Videos/ただよい2_190度_injected.mp4
+!/Videos/ボート復帰2_190度_injected.mp4
+!/Videos/帰還成功2_190度_injected.mp4
+!/Videos/ビーチバレー_190度_injected.mp4
+!/Videos/ビーチボールただよい_190度_injected.mp4
+!/Videos/泳ぎ（外）_190度_injected.mp4
+!/Videos/ビーチバレー復帰（？）_190度_injected.mp4

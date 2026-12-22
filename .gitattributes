@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep the distribution MP4s in Git LFS.
+Videos/*.mp4 filter=lfs diff=lfs merge=lfs -text
