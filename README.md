@@ -8,7 +8,7 @@ This repository is the English supplement for the accompanying paper. The origin
 
 ## Distribution snapshot for collaborative research
 
-This repository is based on the `VR_interactive` project developed by `[Author / Affiliation]` as of 21 December 2026. It is maintained independently of the development history and stores the Unity project together with the distribution teaching videos.
+This repository is based on the `VR_interactive` project developed by torigoe-lab as of 21 December 2026. It is maintained independently of the development history and stores the Unity project together with the distribution teaching videos.
 
 **First-time restore.** Place the distribution MP4 files in `Videos/` at the repository root. These files have been checked for identifiable people, and mosaic processing has been applied where needed. The video payloads are stored with [Git LFS](https://git-lfs.com/). The videos are not packed into the APK. After cloning, copy them manually to the Quest as described below.
 
@@ -166,33 +166,3 @@ During restore, `Import Error Code:(4)` related to the timestamp of `OpenXR Pack
 GitHub Desktop on the clone showed five configuration files as changed, and each file’s diff pane showed `No content changes found`. That display alone does not prove that every file at build time matched the commit.
 
 </details>
-
-## Citation
-
-`[CITATION: add the paper title, authors, venue, year, and DOI]`
-
-```bibtex
-@article{placeholder2026vrinteractive,
-  title   = {[Paper title]},
-  author  = {[Author / Affiliation]},
-  journal = {[Venue]},
-  year    = {2026},
-  doi     = {[DOI]}
-}
-```
-
-## Data / Archive Availability
-
-`[DATA / ARCHIVE: add the Zenodo or other long-term archive DOI, version, and access conditions]`
-
-This Git repository is the working supplement for the Unity project and the LFS-managed distribution videos. A frozen archival snapshot, if deposited, should be cited separately from the GitHub URL.
-
-## License & Terms of Use
-
-These terms must be confirmed before publication. Code, video/audio media, fonts, and third-party packages are not automatically covered by a single license.
-
-- **Source code and Unity project files:** `[LICENSE: confirm the license for C# scripts, scenes, and project settings]`
-- **Distribution videos and audio in `Videos/`:** `[LICENSE / TERMS: confirm permitted use, redistribution, and whether faces or voices remain restricted after mosaic processing]`
-- **Fonts:** `[LICENSE: confirm Yu Gothic / YuGothR.ttc redistribution terms. Liberation Sans is bundled with TextMesh Pro under the SIL Open Font License 1.1; keep the accompanying OFL notice.]`
-- **Third-party software:** `[LICENSE: confirm Meta XR SDK, Unity packages, and any other redistributed dependencies]`
-- **Research data:** participant CSV files, on-device logs, and source footage are not included in this repository. `[TERMS: state where such data are stored and who may access them]`
