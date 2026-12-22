@@ -6,10 +6,6 @@ A branching 360-degree VR video learning module for Meta Quest 3. Learners watch
 
 This repository is the English supplement for the accompanying paper. The original Japanese documentation is preserved in [`README_ja.md`](README_ja.md).
 
-## Distribution snapshot for collaborative research
-
-This repository is based on the `VR_interactive` project developed by torigoe-lab as of 21 December 2026. It is maintained independently of the development history and stores the Unity project together with the distribution teaching videos.
-
 **First-time restore.** Place the distribution MP4 files in `Videos/` at the repository root. These files have been checked for identifiable people, and mosaic processing has been applied where needed. The video payloads are stored with [Git LFS](https://git-lfs.com/). The videos are not packed into the APK. After cloning, copy them manually to the Quest as described below.
 
 - Clone in an environment where [Git LFS is configured](https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage). If the videos arrive as small text pointer files, run `git lfs install --local` in the clone root, then `git lfs pull`.
